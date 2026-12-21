@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boardingworld.github.io/sitemap.xml
+Sitemap: https://boardingworld.github.io/ehouse/sitemap.xml
